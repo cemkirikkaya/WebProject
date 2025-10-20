@@ -1,0 +1,20 @@
+﻿@model WebProject.Models.classes.Yetenekler
+@{
+    ViewData["Title"] = "YetenekGüncelle";
+    Layout = "~/Views/Shared/_LayoutNavbar.cshtml";
+}
+
+<form class="form-group" method="post">
+    @Html.HiddenFor(x => x.ID)
+    <div style="margin-bottom: 20px">
+        <label>Yetenek Açıklama</label>
+        @Html.TextBoxFor(x => x.Aciklama, new { @class = "form-control" })
+    </div>
+    <div style="margin-bottom: 20px">
+        <label>Yetenek Değeri</label>
+        @Html.TextBoxFor(x => x.Deger, new { @class = "form-control" })
+    </div>
+    <div>
+        <button class="btn btn-warning">Güncelle</button>
+    </div>
+</form>

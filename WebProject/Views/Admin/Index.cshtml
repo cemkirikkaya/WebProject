@@ -1,0 +1,27 @@
+﻿@using WebProject.Models.classes
+@model List<WebProject.Models.classes.Yetenekler>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_LayoutNavbar.cshtml";
+}
+
+<table class="table table-bordered">
+    <tr>
+        <th>ID</th>
+        <th>YETENEK</th>
+        <th>DEĞER</th>
+        <th>SİL</th>
+        <th>GÜNCELLE</th>
+    </tr>
+    @foreach(var p in Model)
+    {
+        <tr>
+            <td>@p.ID</td>
+            <td>@p.Aciklama</td>
+            <td>@p.Deger</td>
+            <td><a href="/Admin/YetenekSil/@p.ID" class="btn btn-danger">SİL</a></td>
+            <td><a href="/Admin/YetenekGüncelle/@p.ID" class="btn btn-success">GÜNCELLE</a></td>
+        </tr>
+    }
+</table>

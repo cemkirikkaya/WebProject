@@ -1,0 +1,205 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+/* === Genel Ayarlar === */
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(135deg, #1c1f26, #343a40);
+    color: #fff;
+    text-align: center;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* === Ana konteyner === */
+.main {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+}
+
+    /* === Baþlýk === */
+    .main h1 {
+        font-family: 'Questrial', sans-serif;
+        font-size: 2.4em;
+        margin-bottom: 30px;
+        letter-spacing: 1px;
+        color: #00c3ff;
+    }
+
+/* === Profil Alaný === */
+.profile-grid {
+    margin-bottom: 30px;
+}
+
+    .profile-grid img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border: 4px solid #00c3ff;
+        object-fit: cover;
+        margin-bottom: 15px;
+    }
+
+    .profile-grid h2 {
+        font-size: 1.8em;
+        margin-bottom: 8px;
+    }
+
+    .profile-grid p {
+        font-size: 1em;
+        color: #ccc;
+    }
+
+/* === Yetenekler Baþlýðý === */
+.title {
+    font-size: 1.5em;
+    margin: 20px 0;
+    color: #00e6ac;
+    text-transform: uppercase;
+}
+
+/* === Yetenek Çubuklarý === */
+.bar_group {
+    width: 80%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.bar_group_bar {
+    position: relative;
+    display: block;
+    height: 20px;
+    background: rgba(0, 195, 255, 0.4);
+    border-radius: 20px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+    .bar_group_bar::before {
+        content: attr(label);
+        position: absolute;
+        left: 10px;
+        top: -25px;
+        color: #fff;
+        font-size: 0.9em;
+    }
+
+    .bar_group_bar::after {
+        content: "";
+        display: block;
+        height: 100%;
+        background: linear-gradient(90deg, #00c3ff, #00e6ac);
+        width: 0;
+        border-radius: 20px;
+        transition: width 1.5s ease-in-out;
+    }
+
+    /* Çubuklarýn deðerine göre geniþlik */
+    .bar_group_bar[value="180"]::after {
+        width: 72%;
+    }
+
+    .bar_group_bar[value="200"]::after {
+        width: 80%;
+    }
+
+    .bar_group_bar[value="220"]::after {
+        width: 88%;
+    }
+
+    .bar_group_bar[value="250"]::after {
+        width: 100%;
+    }
+
+/* === Sosyal Medya === */
+.social-icons {
+    margin-top: 40px;
+}
+
+    .social-icons ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .social-icons li {
+        display: inline-block;
+        margin: 0 10px;
+    }
+
+    .social-icons a {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        color: #00c3ff;
+        font-size: 18px;
+        transition: all 0.3s ease;
+        text-decoration: none;
+    }
+
+        .social-icons a:hover {
+            background: #00c3ff;
+            color: #fff;
+        }
+
+/* === Copyright === */
+.copyright {
+    margin-top: 50px;
+    font-size: 0.9em;
+    color: #aaa;
+}
+
+    .copyright a {
+        color: #00e6ac;
+        text-decoration: none;
+    }
+
+        .copyright a:hover {
+            text-decoration: underline;
+        }
+
+/* === Mobil Uyum === */
+@media (max-width: 600px) {
+    .main {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .profile-grid img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .bar_group {
+        width: 100%;
+    }
+}
